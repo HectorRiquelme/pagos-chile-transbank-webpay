@@ -2,6 +2,13 @@
 
 Proyecto que simula el flujo completo de pago de **Transbank WebPay Plus** para una tienda de ropa chilena. Incluye backend en Node.js + Express con SQLite y frontend en React + Vite + Tailwind.
 
+
+## Pantallas
+
+![transbank-catalogo](docs/screenshots/transbank-catalogo.png)
+
+![transbank-admin](docs/screenshots/transbank-admin.png)
+
 > Este proyecto es solo una **simulacion** con fines educativos. No procesa pagos reales ni se conecta a los servicios de Transbank.
 
 ## Caracteristicas
