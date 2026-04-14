@@ -1,0 +1,22 @@
+{
+  "name": "webpay-mock-backend",
+  "version": "1.0.0",
+  "description": "Backend simulado de Transbank WebPay Plus para tienda de ropa chilena",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "author": "Hector Riquelme <HectorRiquelme@users.noreply.github.com>",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
